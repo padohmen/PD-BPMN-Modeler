@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.custom-shadow .djs-visual {
+  filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.4));
+}
+
+.custom-bevel .djs-visual {
+  filter: drop-shadow(-2px -2px 2px rgba(255, 255, 255, 0.9)) drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.3));
+}
+
+.custom-shadow.custom-bevel .djs-visual {
+  filter: drop-shadow(-2px -2px 2px rgba(255, 255, 255, 0.9)) drop-shadow(4px 4px 5px rgba(0, 0, 0, 0.5));
+}
